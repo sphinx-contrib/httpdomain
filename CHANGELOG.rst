@@ -18,6 +18,8 @@ Major changes
 Minor changes
 .............
 
+-   Document how to omit the HTTP routing table from LaTeX output while keeping endpoint references. [:issue:`29`]
+
 
 Version 2.2.1
 `````````````

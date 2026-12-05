@@ -219,6 +219,18 @@ If you want to reference the generated routing table, you can use:
 
 .. versionadded:: 1.8.0
 
+To omit the routing table from a PDF while keeping links such as
+``:http:get:`/users``` working, leave the HTTP directives indexed and set
+:external+sphinx:confval:`latex_domain_indices` in :file:`conf.py`:
+
+.. sourcecode:: python
+
+   latex_domain_indices = False
+
+This disables all domain indices in LaTeX output and leaves HTML output unchanged.
+To keep selected indices, list them explicitly; for example,
+``latex_domain_indices = ['py-modindex']`` keeps the Python module index.
+
 
 .. _directives:
 .. _http-directives:
@@ -293,7 +305,8 @@ HTTP options
 Additionally, you may specify custom options to the directives:
 
 ``noindex``
-   Excludes specific directive from HTTP routing table.
+   Excludes the directive from the HTTP routing table and from cross-reference lookup.
+   The resource still has an anchor on the page.
 
    .. sourcecode:: rst
 
