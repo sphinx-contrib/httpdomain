@@ -18,6 +18,8 @@ Major changes
 Minor changes
 .............
 
+-   Bumped uv-build requirement from >=0.12.22,<0.13.0 to >=0.12.22,<0.15.0. [:pull:`160`]
+
 
 Version 2.2.1
 `````````````
