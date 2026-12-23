@@ -20,6 +20,8 @@ Minor changes
 
 -   Bumped uv-build requirement from >=0.12.22,<0.13.0 to >=0.12.22,<0.15.0. [:pull:`160`]
 
+-   Document how to omit the HTTP routing table from LaTeX output while keeping endpoint references. [:issue:`29`]
+
 
 Version 2.2.1
 `````````````
